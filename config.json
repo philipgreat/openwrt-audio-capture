@@ -1,0 +1,10 @@
+{
+    "sample_rate": 8000,
+    "channels": 1,
+    "bits_per_sample": 16,
+    "save_path": "./data/voice/",
+    "udp_target": "127.0.0.1",
+    "udp_port": 9000,
+    "max_file_duration": 3600,
+    "max_file_size_mb": 50
+}
